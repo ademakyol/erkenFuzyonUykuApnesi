@@ -1,0 +1,14 @@
+Veri ve Kod Erişilebilirliği (P152 — Mendeley [26]–[29] durur)
+
+--- Yapıştırılacak metin ---
+
+Apnea-ECG ve UCD kayıtları PhysioNet üzerinden açık erişimlidir [26], [27], [28], [29]. Raporlanan sonuçları yeniden üreten kaynak kod, 60 saniyelik 8 Hz ön işlemli pencereler ve kanal ablasyonu çıktıları https://github.com/DEPO_ADRESI adresinde yer almaktadır. Ham polisomnografi dosyaları depoya alınmamıştır.
+
+--- Ne paylaşılır ---
+data/apnea, data/ucd   8 Hz NPZ (n, 480, 4): flow, rib, abdo, spo2
+src/                   yükleyici, katlar, 1B/2B, eğitim
+results/               Tablo 4 özeti
+
+--- Ne paylaşılmaz ---
+Ham PSG (PhysioNet’te kalır)
+128 Hz süzgeç / EKG yolu yok
